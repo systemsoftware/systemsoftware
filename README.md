@@ -1,5 +1,5 @@
 # 💫 About Me:
-SwiftUI & Node.js developer<br><br>[App Store]([https://apps.apple.com/us/app/balance-browser/id6789459733](https://apps.apple.com/us/developer/bryce-agostini/id1532555563))<br>[Steam](https://store.steampowered.com/search/?developer=Bryce)<br>[npm](https://www.npmjs.com/~systemsoftware)
+SwiftUI & Node.js developer. You can find my projects here or on <br>[App Store](https://apps.apple.com/us/developer/bryce-agostini/id1532555563)<br>[Steam](https://store.steampowered.com/search/?developer=Bryce)<br>[npm](https://www.npmjs.com/~systemsoftware)
 
 
 # 💻 Tech Stack:
